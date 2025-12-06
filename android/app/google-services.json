@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "12917873088",
+    "project_id": "captioncrafter-ai",
+    "storage_bucket": "captioncrafter-ai.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:12917873088:android:afd2ef775b83dc92ff5025",
+        "android_client_info": {
+          "package_name": "com.example.captionify"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "12917873088-3jq3bsc1h7j6v8s11oosigefo533k80v.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.captionify",
+            "certificate_hash": "7da12bf30294b20e56d4547ccb28a1e3b04db891"
+          }
+        },
+        {
+          "client_id": "12917873088-egkt639nfdc1uc25uaast4ed1cdak7eb.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAfOZViSO2Yclm0Y51mADX9s2iQ1exHvSs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "12917873088-egkt639nfdc1uc25uaast4ed1cdak7eb.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "12917873088-s5fd56ec5l9pcvs47athj6tvhl7rigia.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.captionify"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
